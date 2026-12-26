@@ -1,4 +1,4 @@
-A simple resistive divider network to dampen the output of an audio amplifier 16db.
+A simple resistive divider network that dampens the output of an audio amplifier by 16db.
 
 ## The problem
 
@@ -6,7 +6,7 @@ A simple resistive divider network to dampen the output of an audio amplifier 16
 
 See that spike at 6kHz? It was always there no matter what volume my Logitech Z-5500 Digital was set to. Very annoying.
 
-The solution was this attenuator circuit that was fitted to each of the 5 channels of the amplifier. That peak at 6kHz is now 16db less annoying. Problem solved.
+The solution is this attenuator circuit on each of the 5 channels of the amplifier. That peak at 6kHz is now 16db less annoying. Problem solved.
 
 ## Front
 
@@ -18,9 +18,9 @@ With instructions on how to tune the final resistor values.
 
 ![](16db%20speaker%20attenuator-back.jpg)
 
-## 1/2 3d printable enclosure
+## 1/2 3D printable enclosure
 
-Print 2, they fit together. There are slots in which the pcb's fit.
+Print 2, they fit together. The PCBs fit in the slots.
 
 ![](16db%20speaker%20attenuator-0.5-box.jpg)
 
